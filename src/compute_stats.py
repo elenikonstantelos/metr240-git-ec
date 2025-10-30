@@ -6,7 +6,7 @@ p.add_argument("-n", type=int, default=1000, help="grid size")
 args = p.parse_args()
 
 # stand-in for a model field: sin from 0..2π with n samples
-field = [math.sin(2*math.pi*i/(args.n-1 if args.n>1 else 1)) for i in range(args.n)]
+field = [math.cos(2*math.pi*i/(args.n-1 if args.n>1 else 1)) for i in range(args.n)]
 
 N = args.n
 vmin = min(field) if field else float('nan')
