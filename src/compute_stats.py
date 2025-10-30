@@ -13,7 +13,7 @@ vmin = min(field) if field else float('nan')
 vmax = max(field) if field else float('nan')
 vmean = (sum(field)/len(field)) if field else float('nan')
 
-stats = {"N": N, "min": float(vmin), "max": float(vmax), "mean": float(vmean)}
+stats = {"N": N, "min": float(vmin), "max": float(vmax), "avg": float(vmean)}
 
 with open("results/summary.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=stats.keys())
